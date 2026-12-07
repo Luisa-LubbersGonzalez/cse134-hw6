@@ -1,0 +1,67 @@
+---
+layout: layouts/base.html
+title: About Me
+permalink: /about-me.html
+pageScript: dog-card.js
+---
+<h1>About Me!</h1>
+    <img src="/pictures/me.jpg" alt="A picture of me in Luxembourg" width="310" height="350">
+    <p>Hello! I'm Luisa Lubbers Gonzalez, a 4th year at UC San Diego studying Computer Science. I was born and raised in San Diego, and am very passionate about my city, contributing to our society, helping those I can, and learning more to make that possible.</p>
+
+    <section>
+        <h2>Quick Facts</h2>
+        <ul>
+            <li><b>Age:</b> 21</li>
+            <li><b>School(s):</b> Nestor Language Charter Elementary School, Hilltop Middle School, Hilltop High School, University of California, San Diego</li>
+            <li><b>Major:</b> Computer Science</li>
+            <li><b>Hobbies:</b> Hanging out with Family and Friends, K-Pop, Volleyball, Listening to Music, Reading, Watching Movies and TV Shows, Making Lists </li>
+        </ul>
+        <p>
+            <label for="degree-progress">Degree Progress:</label>
+            <progress id="degree-progress" value="3.25" max="4">Year 3 of 4</progress>
+        </p>
+    </section>
+
+    <section>
+        <h2>Some of my favorite things</h2>
+        <h3>Favorite Food</h3>
+        <p>My favorite food is Mexican food, especially tacos and birria. I always get beans and rice to go with my meals. A close second would have to be Italian food. You can never go wrong with a good pasta, pizza, or lasagna.</p>
+        <h3>Favorite Movies/TV Shows</h3>
+        <p>I have a wide variety of favorite movies and TV shows. I'm not the super judgmental type when it comes to movies, as long as I enjoyed watching it, I think they are good movies. But if I had to give my top 3, they would be:</p>
+        <ol>
+            <li>Cars</li>
+            <li>Star Wars: The Empire Strikes Back</li>
+            <li>Project Hail Mary</li>
+        </ol>
+        <p> As for my favorite TV shows, I must admit that I am a big Anime watcher, and those shows are some of my favorite pieces of media. My top 3 shows would be: </p>
+        <ol>
+            <li>Jujutsu Kaisen</li>
+            <li>Attack on Titan</li>
+            <li>Demon Slayer</li>
+        </ol>
+        <h3>Favorite Music</h3>
+        <p>As I mentioned in my hobbies, I love listening to music. My favorite genre is K-Pop, and I'm really big on going to concerts. Some of my favorite songs are: </p>
+        <ul>
+            <li>Lost Island - ENHYPEN</li>
+            <li>Selfish Waltz - ATEEZ</li>
+            <li>House of Cards - BTS</li>
+            <li>Human Nature - Michael Jackson</li>
+            <li>Ring Ring Ring - Tyler, The Creator</li>
+        </ul>
+    </section>
+
+    <section>
+        <dog-card id="my-dog-card"></dog-card>
+        <button type="button" id="dog-details-toggle" aria-controls="my-dog-card" hidden>Hide dog details</button>
+        <noscript>
+            <p>Enable JavaScript to see photos of my dogs! :&#41</p>
+        </noscript>
+    </section>
+
+    <section>
+        <h2>My Travels</h2>
+        <p>In the United States, I have been to around 30 states. Outside of the U.S., I have been to 9 other countries: </p>
+        <p>Mexico, Canada, Japan, South Korea, The Netherlands, Germany, Luxembourg, France, and Belgium.</p>
+        <p>My favorite place to visit has been Japan. There is so much to explore, so much culture to appreciate, great food to eat, and a peaceful environment to relax in.</p>
+        <p>To learn more details of my travels, please visit my <a href="/my-travels.html">travel page</a>!</p>
+    </section>

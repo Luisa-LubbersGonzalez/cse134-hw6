@@ -1,0 +1,49 @@
+---
+layout: layouts/base.html
+title: Contact Form with JS
+permalink: /form-with-js.html
+pageScript: form.js
+---       
+       <h1>Contact Form</h1>
+        <p>All fields marked <strong>(required)</strong> must be filled in before the form can be sent.</p>
+    
+        <form action="https://httpbin.org/post" method="POST">
+            <div class="field">
+                <label for="name">Name (required)</label>
+                <p id="name-hint" class="hint">1 to 100 characters. Any letters, spaces, apostrophes, or hyphens are allowed.</p>
+                <input type="text" id="name" name="name" autocomplete="name" required minlength="1" maxlength="100" aria-describedby="name-hint name-error">
+            </div>
+
+            <div class="field">
+                <label for="email">Email (required)</label>
+                <p id="email-hint" class="hint">Must be a valid email address, like name@example.com</p>
+                <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hint email-error">
+            </div>
+
+            <div class="field">
+                <label for="comments">Comments (required)</label>
+                <p id="comments-hint" class="hint">10 to 1000 characters.</p>
+                <textarea id="comments" name="comments" rows="6" required minlength="10" maxlength="1000" aria-describedby="comments-hint comments-error char-count"></textarea>
+            </div>
+
+            <section id="info-area" class="message-area" hidden>
+                <h2>Character count</h2>
+                <p id="char-count"></p>
+                <p id="char-warning" aria-live="polite"></p>
+            </section>
+
+            <section id="error-area" class="message-area" aria-live="polite" hidden>
+                <h2>Problems to fix</h2>
+                <p id="no-errors">Nothing to fix right now.</p>
+                <ul>
+                    <li id="name-error" hidden></li>
+                    <li id="email-error" hidden></li>
+                    <li id="comments-error" hidden></li>
+                </ul>
+            </section>
+
+            <input type="hidden" name="possible_bot" value="true">
+            <input type="hidden" name="form-errors" id="form-errors">
+
+            <button type="submit">Send Message</button>
+        </form>

@@ -1,0 +1,340 @@
+/* Setting up the variables */
+:root {
+    --pink: #F7C6DC;
+    --purple: #D9C8F5;
+    --blue: #C3E2F7;
+    --accent: #7A4FB5;
+    --text: #3B2A4D;
+    --background: #FFF7FB;
+    --main-font: "Lora", Georgia,  serif;
+    --page-width: 900px;
+    --radius: 12px;
+    --spacing: 1.5rem;
+    --surface: white;
+    --error: #B3261E;
+    --error-background: #FFF0F3;
+    --success: #2E7D32;
+    --warning: #8A4B00;
+    --on-accent: white;
+    --field-background: white;
+    color-scheme: light;
+}
+
+/* Setting up variables, but for the dark theme */
+:root[data-theme="dark"] {
+    --pink: #5A3550;
+    --purple: #4A3A66;
+    --blue: #2F4A63;
+    --accent: #C9A7F5;
+    --text: #F3E8F7;
+    --background: #1E1726;
+    --surface: #2A2035;
+    --error: #FF9AA2;
+    --error-background: #3A1E28;
+    --success: #7BD88F;
+    --warning: #FFC27A;
+    --on-accent: #1E1726;
+    --field-background: #1E1726;
+    color-scheme: dark;
+}
+
+/* Body tag throughout all the pages */
+body{
+    margin: 0;
+    font-family: var(--main-font);
+    color: var(--text);
+    background-color: var(--background);
+    line-height: 1.5;
+}
+
+/* Header tags */
+header {
+    background: linear-gradient(to right, var(--pink), var(--purple), var(--blue));
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Child and descendant combinators to make the link in my header look more like a title, which is inside of the paragraph */
+header > p a {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: var(--text);
+    text-decoration: none;
+}
+
+/* Descendant combinator for the ul tags inside the navigator tags to seperate and center the different navigation options */
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0.5rem 0;
+}
+ 
+/* Descendant combinator for the a tags inside the navigator tags, give round look to navigation */
+nav a {
+    display: block;
+    padding: 0.4em;
+    background-color: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 20px;
+    color: var(--accent);
+    text-decoration: none;
+}
+
+/* Attribte selector to highlight the navigation link for the page that I am currently on */
+a[aria-current="page"] {
+    background-color: var(--accent);
+    color: var(--on-accent);
+}
+
+/* For the content in the main tags */
+main {
+    max-width: var(--page-width);
+    margin: auto;
+    padding: var(--spacing);
+}
+
+/* h1 tags */
+h1 {
+    font-size: 2rem;
+    color: var(--accent);
+}
+
+/* h2 tags */
+h2 {
+    font-size: 1.5rem;
+    color: var(--accent);
+}
+
+/* Adjacent siblings combinator so that the first paragraph after a second header is a little bigger */
+h2 + p {
+    font-size: 1.2rem;
+}
+
+/* h3 tags */
+h3 {
+    font-size: 1.3rem;
+}
+
+/* section and article tags */
+section, article {
+    background-color: var(--surface);
+    border: 2px solid var(--purple);
+    border-radius: var(--radius);
+    padding: 1rem;
+    margin-bottom: var(--spacing);
+}
+
+/* To make my images look a little rounder a photocard effect */
+img {
+    max-width: 100%;
+    width: 315px;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    height: auto;
+    border: 5px solid var(--surface);
+    border-radius: var(--radius);
+    box-sizing: border-dox;
+}
+
+/* Child combinator to center my images relative to the home page */
+main > picture img, main > img, main > section article picture img  {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* iframe tags */
+iframe {
+    max-width: 100%;
+    border: 3px solid var(--blue);
+}
+
+/* Custom elements from HW2 moved to CSS file */
+trip-highlight {
+    display: block;
+    border: 2px dashed var(--accent);
+    border-radius: var(--radius);
+    background-color: var(--blue);
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+/* fieldset tag in contact form */
+fieldset {
+    border: 2px solid var(--pink);
+    border-radius: var(--radius);
+    margin-bottom: var(--spacing);
+}
+
+/* textarea tags and text/email input type look */
+input[type="text"], input[type="email"], textarea {
+    width: 350px;
+    max-width: 100%;
+    padding: 0.5rem;
+    border: 2px solid var(--purple);
+    font-family: var(--main-font);
+    background-color: var(--field-background);
+    color: var(--text);
+}
+
+/* button tag */
+button{ 
+    padding: 0.4rem;
+    background-color: var(--pink);
+    border: 1.6px solid var(--accent);
+    color: var(--text);
+    font-size: 1rem;
+}
+
+/* To create a footer look */
+footer{ 
+    background-color: var(--purple);
+    text-align: center;
+    padding: 0.5rem;
+}
+
+/* Look for hovering over links */
+a:hover { 
+    color: var(--text);
+    background-color: var(--blue);
+}
+
+/* Look for hovering over buttons */
+button:hover {
+    background-color: var(--blue);
+}
+
+/* Focusing on interactive elements */
+a:focus, input:focus, textarea:focus, button:focus { 
+    outline: 2px solid var(--accent);
+    outline-offset: 1.5px;
+}
+
+/* Media query that changes the layout for a narrow screen */
+@media (max-width: 500px) {
+    nav ul { 
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    main {
+        padding: 1rem;
+    }
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-bottom: var(--spacing);
+}
+
+.hint {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+input:required, textarea:required {
+    border-color: var(--accent);
+}
+
+input:user-invalid, textarea:user-invalid {
+    border-color: var(--error);
+    border-style: dashed;
+    background-color: var(--error-background);
+}
+
+input:user-valid, textarea:user-valid {
+    border-color: var(--success);
+}
+
+#char-warning.warning {
+    font-weight: bold;
+    color: var(--warning);
+}
+
+#char-warning.at-limit, #error-area li {
+    font-weight: bold;
+    color: var(--error);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+        animation: none;
+    }
+}
+
+.message-area {
+    padding: 0.5rem 1rem;
+}
+
+.message-area h2 {
+    font-size: 1.1rem;
+    margin: 0 0 0.25rem;
+}
+
+.message-area p {
+    font-size: 1rem;
+    margin: 0.25rem 0;
+}
+
+dog-card {
+    --dog-card-background: var(--surface);
+    --dog-card-text: var(--text);
+    --dog-card-border: var(--purple);
+    --dog-card-accent: var(--accent);
+    display: block;
+    text-align: center;
+    background-color: var(--dog-card-background, white);
+    color: var(--dog-card-text, #3B2A4D);
+    border: 2px solid var(--dog-card-border, #D9C8F5);
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+dog-card h2 {
+    color: var(--dog-card-accent, #7A4FB5);
+}
+
+dog-card .dog-caption {
+    font-style: italic;
+}
+
+dog-card .dog-status {
+    font-size: 0.9rem;
+}
+
+#dog-details-toggle {
+    display: block;
+    margin: 1rem auto 0;
+    padding: 0.4em 1em;
+    border-radius: 20px;
+}
+
+dog-card .dog-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+dog-card .dog-controls button {
+    padding: 0.4em 1em;
+    border-radius: 20px;
+    border-color: var(--dog-card-accent, #7A4FB5);
+}
+
+[hidden] {
+    display: none !important;
+}
