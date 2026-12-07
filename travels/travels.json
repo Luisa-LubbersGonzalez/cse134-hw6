@@ -1,0 +1,5 @@
+{
+    "layout": "layouts/trip.html",
+    "tags": "trips",
+    "permalink": "/travels/{{ page.fileSlug }}/"
+}

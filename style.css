@@ -335,6 +335,13 @@ dog-card .dog-controls button {
     border-color: var(--dog-card-accent, #7A4FB5);
 }
 
+.trip-photo {
+    display: block;
+    margin: 1rem auto;
+    max-width: 100%;
+    height: auto;
+}
+
 [hidden] {
     display: none !important;
 }

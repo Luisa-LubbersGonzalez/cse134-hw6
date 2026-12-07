@@ -1,4 +1,9 @@
-        <h1>My Travels</h1>
+---
+layout: layouts/base.html
+title: My Travels
+permalink: /travels/
+---
+<h1>My Travels</h1>
         <p>So far, I've been to a total of 10 countries on 3 continents. And this list is growing! I am hopeful that <em>as a graduation gift,</em> my family and I can travel to Spain, Portugal, and Morocco to add 3 countries and one continent to my list.</p>
 
         <section>
@@ -33,26 +38,11 @@
         </section>
         <section>
             <h2>Favorite Trips</h2>
+            {% for trip in collections.trips reversed %}
             <article>
-                 <h3>Japan</h3>
-                <picture>
-                    <img src="pictures/tokyo.jpg" alt="A picture of a small building just outside the Imperial Palace in Tokyo" width="400" height="475">
-                </picture>
-                <p>I visited Tokyo, Kyoto, and Osaka in Japan for a week and a half with my Sister, Mom, and Dad last summer. We were in Japan from July 3-13, 2025. While the weather wasn't ideal, it was truly a once-in-a-lifetime trip with my entire family.</p>
-                <p>I was also fortunate enough to visit <i>again</i> later that year with my Mom, for her birthday. She and I visited Tokyo again from December 13-21, 2025. The weather was definitely much cooler than the previous trip. They were both very notable trips, and have certainly changed my life for the better.</p>
-                <trip-highlight>
-                    <p>If I had to pick the two most memorable moments or places, one from each trip, I think I would say visiting <b>Tokyo Skytree</b> and seeing Mount Fuji during the sunset in December was really special, as was hiking to the top of <b>Fushimi Inari</b> in Kyoto with my Dad and Sister sweating our butts off, that was also really memorable <i>(Don't know if I'll be doing that again)</i>.</p>
-                </trip-highlight>
+                <h3><a href="{{ trip.url }}">{{ trip.data.title }}</a></h3>
+                <p>{{ trip.data.dates }}</p>
+                <p>{{ trip.data.summary }}</p>
             </article>
-            <article>
-                <h3>The Netherlands</h3>
-                <picture>
-                    <img src="pictures/amsterdam.jpg" alt="A photo of one of the many canals throughout Amsterdam" width="500" height="500">
-                </picture>
-                <p>For context, my Dad's family is Dutch and German. I took a 23&amp;Me test, and turns out I am 45% Germanic European from his side. So this summer, my Dad and I took a trip to visit where our ancestors are from. We landed in Amsterdam, and took a mini roadtrip throughout several European countries. We spent the first and last 2 days of our 10 day trip in cities throughout The Netherlands.</p>
-                <trip-higlight>
-                    <p>Amsterdam was full of people, with lots of variability in culture and experiences. We also visited towns like Groningen, which is a Dutch College town, so it was nice to see how international students live their daily lives.</p>
-                </trip-higlight>
-                <p>I must note though, that the scariest part of the trip was most certainly the amount of bikes throughout the country. You had to keep your head on a swivel to make sure you weren't run over by the various people biking throughout the country.</p>
-            </article>
+            {% endfor %}
         </section>
