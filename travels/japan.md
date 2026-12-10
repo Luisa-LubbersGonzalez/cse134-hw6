@@ -7,6 +7,9 @@ image: /pictures/tokyo.jpg
 imageAlt: A small building just outside the Imperial Palace in Tokyo
 imageWidth: 400
 imageHeight: 475
+weatherCity: Tokyo
+latitude: 35.68
+longitude: 139.69
 ---
 I visited Tokyo, Kyoto, and Osaka in Japan for a week and a half with my Sister, Mom, and Dad last summer. While the weather wasn't ideal, it was truly a once-in-a-lifetime trip with my entire family.
 

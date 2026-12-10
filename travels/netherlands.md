@@ -7,6 +7,9 @@ image: /pictures/amsterdam.jpg
 imageAlt: One of the many canals throughout Amsterdam
 imageWidth: 500
 imageHeight: 500
+weatherCity: Amsterdam
+latitude: 52.37
+longitude: 4.90
 ---
 For context, my Dad's family is Dutch and German. I took a 23andMe test, and it turns out I am 45% Germanic European from his side. So this summer, my Dad and I took a trip to visit where our ancestors are from. We landed in Amsterdam and took a mini road trip through several European countries, spending the first and last 2 days of our 10-day trip in cities throughout The Netherlands.
 

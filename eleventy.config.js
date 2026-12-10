@@ -5,4 +5,5 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("dog-card.js");
     eleventyConfig.addPassthroughCopy("pictures");
     eleventyConfig.ignores.add("README.md");
+    eleventyConfig.addPassthroughCopy("weather-now.js");
 };

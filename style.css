@@ -342,6 +342,65 @@ dog-card .dog-controls button {
     height: auto;
 }
 
+weather-now {
+    --weather-background: var(--surface);
+    --weather-text: var(--text);
+    --weather-border: var(--purple);
+    --weather-accent: var(--accent);
+}
+
+weather-now {
+    display: block;
+    max-width: 30rem;
+    margin: 1rem auto;
+    padding: 1rem;
+    text-align: center;
+    background-color: var(--weather-background, white);
+    color: var(--weather-text, #3B2A4D);
+    border: 2px solid var(--weather-border, #D9C8F5);
+    border-radius: 12px;
+}
+
+weather-now .weather-temp {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+    color: var(--weather-accent, #7A4FB5);
+}
+
+weather-now .weather-updated,
+weather-now .weather-status {
+    font-size: 0.9rem;
+}
+
+weather-now[aria-busy="true"] .weather-temp {
+    opacity: 0.5;
+}
+
+weather-now button,
+#units-toggle {
+    padding: 0.4em 1em;
+    border-radius: 20px;
+}
+
+#units-toggle {
+    display: block;
+    margin: 1rem auto 0;
+}
+
+weather-now .weather-forecast {
+    list-style: none;
+    padding: 0;
+    max-width: 22rem;
+    margin: 0 auto;
+    text-align: left;
+}
+
+weather-now .weather-forecast li {
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--weather-border, #D9C8F5);
+}
+
 [hidden] {
     display: none !important;
 }

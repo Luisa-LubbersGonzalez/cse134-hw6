@@ -7,6 +7,9 @@ image: /pictures/skorea.jpg
 imageAlt: A photo of Hyangwonjeong Pavilion on the grounds of Gyeongbokgung Palace, one of the most prominent palaces in Seoul. The weather is overcast and there is a slight drizzle that is noticable in the photo. 
 imageWidth: 400
 imageHeight: 475
+weatherCity: Seoul
+latitude: 37.57
+longitude: 126.98
 ---
 As part of our summer 2025 trip to Eastern Asia, my family and I visited Seoul, South Korea for a week after visiting Japan. My mom, sister, and I are all big fans of k-beauty, k-pop, and k-dramas so it was a great place full of things that we enjoy. The weather remained humid and rainy, similar to Japan, and it certainly added to the ambiance of the trip. 
 

@@ -1,5 +1,6 @@
 ---
 layout: layouts/base.html
+pageScript: weather-now.js
 ---
 <p><a href="/travels/">&larr; Back to all trips</a></p>
 <article>
@@ -8,3 +9,13 @@ layout: layouts/base.html
     <img class="trip-photo" src="{{ image }}" alt="{{ imageAlt }}" width="{{ imageWidth }}" height="{{ imageHeight }}">
     {{ content }}
 </article>
+
+{% if latitude %}
+<section>
+    <h2>Planning your own trip?</h2>
+    <p>Check the weather in {{ weatherCity }} before you pack.</p>
+    <button type="button" id="units-toggle" aria-controls="trip-weather" hidden>Show °C</button>
+    <weather-now id="trip-weather" city="{{ weatherCity }}" latitude="{{ latitude }}" longitude="{{ longitude }}" units="fahrenheit"></weather-now>
+    <noscript><p>Turn on JavaScript to see the current weather in {{ weatherCity }}.</p></noscript>
+</section>
+{% endif %}
