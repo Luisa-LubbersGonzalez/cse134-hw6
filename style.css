@@ -368,8 +368,7 @@ weather-now .weather-temp {
     color: var(--weather-accent, #7A4FB5);
 }
 
-weather-now .weather-updated,
-weather-now .weather-status {
+weather-now .weather-updated, weather-now .weather-status {
     font-size: 0.9rem;
 }
 
@@ -399,6 +398,42 @@ weather-now .weather-forecast {
 weather-now .weather-forecast li {
     padding: 0.3rem 0;
     border-bottom: 1px solid var(--weather-border, #D9C8F5);
+}
+
+#planner-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-width: 22rem;
+    margin: 1rem auto;
+}
+
+#planner-form select, #planner-form input, #planner-form button, #planner-back {
+    font: inherit;
+    padding: 0.4em 0.8em;
+}
+
+#planner-form button, #planner-back {
+    border-radius: 20px;
+    border-color: var(--accent, #7A4FB5);
+}
+
+#planner-status, #planner-summary {
+    text-align: center;
+}
+
+#planner-list {
+    max-width: 30rem;
+    margin: 1rem auto;
+}
+
+#planner-list li {
+    padding: 0.2rem 0;
+}
+
+#planner-back {
+    display: block;
+    margin: 1rem auto;
 }
 
 [hidden] {
