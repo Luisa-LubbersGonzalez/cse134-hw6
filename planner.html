@@ -1,0 +1,40 @@
+---
+layout: layouts/base.html
+title: Packing Planner
+permalink: /planner/
+pageScript: planner.js
+---
+<h1>Packing Planner</h1>
+<p>Planning a trip to one of the cities I've visited? Pick a city and how many days you'll be there, and you'll get a basic packing list based on what I brought, or wish I had.</p>
+<p>Keep in mind, some of these items may be seasonal based, is the weather can be quite different in these locations, depending on the time of year you visit.</p>
+
+<noscript>
+    <p>The packing planner needs JavaScript. You can still read about each city on my <a href="/travels/">Travels</a> page.</p>
+</noscript>
+
+<section id="planner-form-view" aria-labelledby="planner-form-heading">
+    <h2 id="planner-form-heading">Plan your trip</h2>
+    <form id="planner-form" action="/planner/" method="get">
+        <label for="planner-city">City</label>
+        <select id="planner-city" name="city" required>
+            <option value="">Choose a city</option>
+            <option value="Tokyo">Tokyo, Japan</option>
+            <option value="Amsterdam">Amsterdam, The Netherlands</option>
+            <option value="Berlin">Seoul, South Korea</option>
+        </select>
+
+        <label for="planner-days">Number of days (1 to 30)</label>
+        <input type="number" id="planner-days" name="days" min="1" max="30" step="1" required>
+
+        <button type="submit">Make my packing list</button>
+    </form>
+    <p id="planner-status" role="status"></p>
+</section>
+
+<section id="planner-result-view" aria-labelledby="planner-result-heading" hidden>
+    <h2 id="planner-result-heading" tabindex="-1">Your packing list</h2>
+    <p id="planner-summary"></p>
+    <ul id="planner-list"></ul>
+    <button type="button" id="planner-back">Plan another trip</button>
+    <p><a href="/travels/">Read about my trips to these cities</a></p>
+</section>
