@@ -1,6 +1,9 @@
 Live site: https://luisa-lubbersgonzalez.github.io/cse134-hw6/
+
 Travels collection: https://luisa-lubbersgonzalez.github.io/cse134-hw6/travels/
+
 Weather component (Part 3): https://luisa-lubbersgonzalez.github.io/cse134-hw6/travels/japan/
+
 Packing Planner (extra credit): https://luisa-lubbersgonzalez.github.io/cse134-hw6/planner/
 
 ## Build and Preview
@@ -20,14 +23,19 @@ The generated site goes into the `_site/` folder. The site is hosted on GitHub P
 **Part 1 – Shared layout:** The navigation is in `_includes/header.html` and the footer is in `_includes/footer.html`. Both are pulled into every page by `_includes/layouts/base.html`, which also has the `<head>`, the stylesheet, and the theme script. If I edit the header or footer and rebuild, the change shows up on all of these pages:
 
 https://luisa-lubbersgonzalez.github.io/cse134-hw6/
+
 https://luisa-lubbersgonzalez.github.io/cse134-hw6/about-me.html
+
 https://luisa-lubbersgonzalez.github.io/cse134-hw6/contact-me.html
+
 https://luisa-lubbersgonzalez.github.io/cse134-hw6/travels/
+
 https://luisa-lubbersgonzalez.github.io/cse134-hw6/travels/japan/
 
 **Part 2 – Collection:** Each trip is its own Markdown file in `travels/` with front matter (`title`, `summary`, `date`, `dates`, image info, and the city's coordinates). `travels/travels.json` gives every trip the same layout (`_includes/layouts/trip.html`), the `trips` tag, and the URL `/travels/<file-name>/`. I started with Japan and The Netherlands, then added my third trip by creating only `travels/south-korea.md`. After rebuilding, it showed up on the index and got its own page:
 
 Index: https://luisa-lubbersgonzalez.github.io/cse134-hw6/travels/
+
 New detail page: https://luisa-lubbersgonzalez.github.io/cse134-hw6/travels/south-korea/
 
 ### Portfolio Walkthrough
