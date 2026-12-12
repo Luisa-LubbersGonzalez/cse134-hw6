@@ -38,7 +38,7 @@ Index: https://luisa-lubbersgonzalez.github.io/cse134-hw6/travels/
 
 New detail page: https://luisa-lubbersgonzalez.github.io/cse134-hw6/travels/south-korea/
 
-### Portfolio Walkthrough
+## Portfolio Walkthrough
 
 ### 1. Visitor Task and Design Decisions
 

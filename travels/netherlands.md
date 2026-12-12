@@ -1,7 +1,7 @@
 ---
 title: The Netherlands
 summary: A father-daughter trip to see where our Dutch and German ancestors came from, starting and ending in Amsterdam.
-date: 2026-06-15
+date: 2026-09-15
 dates: September 05-15, 2026
 image: /pictures/amsterdam.jpg
 imageAlt: One of the many canals throughout Amsterdam
