@@ -38,6 +38,11 @@ Progressive enhancement means starting from the bottom and working up, so it sta
 
 ### Question 5)
 
-*"Review this code from my portfolio for maintainability. Suppose another developer needs to change or extend it next month. Identify one thing that already makes it easy to maintain and suggest one specific improvement. Explain the benefit, one tradeoff, and how I could verify that the behavior still works. Base your review on the code I shared, and tell me if you need more context."
-What did the AI recommend? Point to the code in your repository that supports or contradicts its reasoning.
-Would you adopt, revise, or reject the suggestion? Why? What would you test before making the change?*
+![AI code review of weather-now.js part 1](pictures/part1.png)
+![AI code review of weather-now.js part 2](pictures/part2.png)
+![AI code review of weather-now.js part 3](pictures/part3.png)
+![AI code review of weather-now.js part 4](pictures/part4.png)
+
+The AI recommended that I create 'const' for 'Fahrenheit' and 'Celsius' in my code instead of having several lines like 'savedUnits === "Fahrenheit"' or 'newUnits = "celsius"'. I would support this change because potential misspellings of either word could affect the users experience, whether that's with regular users, or people who rely on screen readers that don't get the correct grammar needed. 
+
+*What did the AI recommend? Point to the code in your repository that supports or contradicts its reasoning. Would you adopt, revise, or reject the suggestion? Why? What would you test before making the change?*
