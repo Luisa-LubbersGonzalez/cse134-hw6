@@ -168,7 +168,7 @@ form.addEventListener("submit", async function (event) {
 
         statusMessage.textContent = "";
         const params = new URLSearchParams({ city: returnedCity, days: returnedDays });
-        history.pushState(null, "", "/planner/?" + params.toString());
+        history.pushState(null, "", "?" + params.toString());
         showResultView(returnedCity, returnedDays, true);
     } catch (error) {
         console.error(error);
@@ -180,7 +180,7 @@ form.addEventListener("submit", async function (event) {
 });
 
 backButton.addEventListener("click", function () {
-    history.pushState(null, "", "/planner/");
+    history.pushState(null, "", window.location.pathname);
     showFormView();
     citySelect.focus();
 });
