@@ -166,6 +166,7 @@ trip-highlight {
 
 /* fieldset tag in contact form */
 fieldset {
+    min-width: 0;
     border: 2px solid var(--pink);
     border-radius: var(--radius);
     margin-bottom: var(--spacing);
@@ -173,8 +174,9 @@ fieldset {
 
 /* textarea tags and text/email input type look */
 input[type="text"], input[type="email"], textarea {
-    width: 350px;
-    max-width: 100%;
+    width: 100%;
+    max-width: 350px;
+    box-sizing: border-box;
     padding: 0.5rem;
     border: 2px solid var(--purple);
     font-family: var(--main-font);
@@ -434,6 +436,10 @@ weather-now .weather-forecast li {
 #planner-back {
     display: block;
     margin: 1rem auto;
+}
+
+footer a {
+    color: var(--text);
 }
 
 [hidden] {
