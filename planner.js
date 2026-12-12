@@ -1,7 +1,7 @@
-const PLANNER_API_URL = "https://api-oq-134b.site/validate-inputs";
+const PLANNER_API_URL = "https://api.oq-134b.site/validate-inputs";
 
 const CITY_ITEMS = {
-  TOKYO: [
+  Tokyo: [
     "Really comfortable walking shoes, as you'll be walking A LOT", 
     "A coin purse for the yen you'll be using and accumulating", 
     "A small portable fan for the summer, and nice warm layers for the winter", 
@@ -10,7 +10,7 @@ const CITY_ITEMS = {
     "A reusable bag to carry items you purchase",
     "A small notebook, if you want to collect the stamps that are located at different train stations or other popular attractions"
   ], 
-  AMSTERDAM: [
+  Amsterdam: [
     "Shoes that are okay to walk on cobblestone and long distances", 
     "A plug adapter for European outlets(!)", 
     "Layers for the changing weather",
@@ -18,7 +18,7 @@ const CITY_ITEMS = {
     "A portable charger",
     "Patience, because bikers will be everywhere"
   ], 
-  SEOUL: [
+  Seoul: [
     "An umbrella for unexpected rainfall",
     "Comfortable walking shoes",
     "A portable charger",
@@ -45,7 +45,7 @@ function isValidTrip(city, days) {
   return Object.hasOwn(CITY_ITEMS, city) && Number.isInteger(days) && days >= 1 && days <= 30;
 }
 
-function plural(count, words) {
+function plural(count, word) {
   if (count === 1) {
     return count + " " + word;
   } 
@@ -88,7 +88,7 @@ function showResultView(city, days, moveFocus) {
   for (const item of buildPackingList(city, days)) {
     const listItems = document.createElement("li");
     listItems.textContent = item;
-    packingList.appendChild(listItem);
+    packingList.appendChild(listItems);
   }
 
   formView.hidden = true;
@@ -100,10 +100,10 @@ function showResultView(city, days, moveFocus) {
   }
 }
 
-function showViewFormURL(moveFocus) {
-  const params = new URLSeachParams(window.location.search);
+function showViewFromURL(moveFocus) {
+  const params = new URLSearchParams(window.location.search);
 
-  if (params.has("city") || params.has("days") {
+  if (params.has("city") || params.has("days")) {
     const city = params.get("city");
     const days = Number(params.get("days"));
 
@@ -129,13 +129,13 @@ form.addEventListener("submit", async function (event) {
   const days = Number(daysInput.value);
 
   if (!isValidTrip(city, days)) {
-    statsMessage.textContent = "Please choose a city and enter a whole number of days from 1 to 30.";
+    statusMessage.textContent = "Please choose a city and enter a whole number of days from 1 to 30.";
     return;
   }
 
   isSending = true;
   submitButton.textContent = "Making your list...";
-  statusMEssage.textContent = "Checking your trip details...";
+  statusMessage.textContent = "Checking your trip details...";
 
   try {
     const response = await fetch(PLANNER_API_URL, {
@@ -145,7 +145,7 @@ form.addEventListener("submit", async function (event) {
             signal: AbortSignal.timeout(8000)
         });
 
-    if (!reponse.ok) {
+    if (!response.ok) {
       let serveError = "";
       try {
         const errorData = await reponse.json();
